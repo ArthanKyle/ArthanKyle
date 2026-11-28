@@ -1,12 +1,13 @@
 <h1 align="center">👋 Hi, I'm Arthan Kyle Ydeo</h1>
 
 <p align="center">
-  <strong>Software Developer • System Development Graduate • Mobile & Web Specialist</strong>
+  <strong>Full-Stack &amp; Mobile Software Developer • BSIT (System Development)</strong>
 </p>
 
 <p align="center">
-  I build <strong>automation-driven web and mobile applications</strong> with a strong focus on
-  system design, scalability, and real-world usability using React, Node.js, and cloud-based tools.
+  I build <strong>full-stack web and cross-platform mobile applications</strong> with a strong focus on
+  REST APIs, system design, database management, and real-world integrations using React, Node.js,
+  Laravel, and Flutter.
 </p>
 
 ---
@@ -19,46 +20,58 @@
 
 ### 🧩 About Me
 
-- 👨‍🏫 Currently teaching at a Private College  
-- ⚙️ Building scalable **web systems (React + Node)**  
-- 📱 Background in **mobile (Flutter) & game dev (Unity)**  
+- 👨‍🏫 IT Instructor at <strong>PHINMA University of Pangasinan</strong>
+- ⚙️ Building web &amp; mobile apps with <strong>React, Node.js, Laravel &amp; Flutter</strong>
+- 🛡️ Certified Cybersecurity Professional (<strong>CCP</strong>)
 - 🧠 Currently exploring:
-  - Scalability & System Architecture  
-  - AI & Machine Learning  
-  - Blockchain Integration  
+  - Scalable System Architecture
+  - Applied AI &amp; Forecasting
+  - Secure Software Engineering
 
 </td>
 
 <td width="50%" valign="top">
 
-### 🚀 Current Stack
+### 🚀 Core Stack
 
 <p align="center">
 <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white"/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white"/>
 <img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
 </p>
 
-### 🧠 Previous Experience
+### 🧰 Additional Tools &amp; Experience
 
 <p align="center">
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=black"/>
-<img src="https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white"/>
 </p>
 
 </td>
 </tr>
 </table>
+
+---
+
+## 🌟 Key Projects
+
+- **StockSenseAI** — Full-stack inventory and sales forecasting system built with React 19, TypeScript, Node.js, Express, Prisma, PostgreSQL, Redis, Docker, and a Python/FastAPI demand-forecasting microservice.
+- **FlatConnect** — ISP and network client/billing management platform built with Laravel Livewire and MySQL, featuring TP-Link Omada telemetry/access control and PayMongo payment workflows.
+- **Ala Carte** — Cross-platform mobile e-commerce app built with Flutter (MVVM), Laravel REST API, and MySQL.
+- **Kahel Hotel &amp; ACE** — Team-led Flutter mobile applications featuring Firebase real-time workflows, activity/GPS tracking, and academic classroom management.
 
 ---
 
@@ -79,11 +92,6 @@
     width="45%"
   />
 </p>
-
-<img
-  src="https://github-readme-stats.vercel.app/api?username=ArthanKyle&show_icons=true&theme=github_dark&hide_title=true&count_private=true&cache_seconds=3600"
-  width="100%"
-/>
 
 ---
 
