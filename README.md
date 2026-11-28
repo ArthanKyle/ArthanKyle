@@ -20,7 +20,6 @@
 
 ### 🧩 About Me
 
-- 👨‍🏫 IT Instructor at <strong>PHINMA University of Pangasinan</strong>
 - ⚙️ Building web &amp; mobile apps with <strong>React, Node.js, Laravel &amp; Flutter</strong>
 - 🛡️ Certified Cybersecurity Professional (<strong>CCP</strong>)
 - 🧠 Currently exploring:
